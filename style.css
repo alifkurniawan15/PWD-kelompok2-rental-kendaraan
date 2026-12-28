@@ -1,0 +1,186 @@
+/* Mengatur tampilan dasar halaman */
+body {
+  margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f6fb;
+
+    /* Membuat form berada di tengah halaman */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Kotak utama login */
+.login-container {
+    background-color: white;
+    width: 350px;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* Judul halaman */
+.login-container h2 {
+    text-align: center;
+    font-size: 28px;
+    margin-top: 0;
+    margin-bottom: 22px;
+    color: #333;
+}
+
+/* Label input */
+.login-container label {
+    display: block;
+    margin-bottom: 7px;
+    color: #444;
+}
+
+/* Kotak input */
+.login-container input {
+    width: 100%;
+    padding: 11px;
+    margin-bottom: 17px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    box-sizing: border-box;
+    font-size: 15px;
+}
+
+/* Tampilan ketika input dipilih */
+.login-container input:focus {
+    outline: 2px solid #222;
+    border-color: #222;
+}
+
+/* Tombol masuk */
+.login-container button {
+    width: 100%;
+    padding: 12px;
+    background-color: #204fd3;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* Efek ketika tombol diarahkan kursor */
+.login-container button:hover {
+    background-color: #1741b5;
+}
+
+/* TAMBAH: khusus halaman login (background foto + posisi tengah) */
+.login-page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    box-sizing: border-box;
+    background-color: #ffffff;
+}
+
+/* Kotak utama login (tetap sama, cuma tambah sedikit transparansi opsional) */
+.login-container {
+    background-color: rgba(255, 255, 255, 0.96);
+    width: 350px;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* TAMBAH: judul & subjudul web rental kendaraan di dalam kartu login */
+.login-brand {
+    text-align: center;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    color: #204fd3;
+    margin-bottom: 6px;
+}
+
+.login-sub {
+    text-align: center;
+    font-size: 13px;
+    color: #666;
+    margin-top: -12px;
+    margin-bottom: 20px;
+}
+
+/* Pesan ketika login gagal */
+.pesan-error {
+    background-color: #fce4e4;
+    color: #a33;
+    padding: 12px;
+    border-radius: 7px;
+    text-align: center;
+    margin-bottom: 17px;
+    font-size: 14px;
+}
+
+/* Pesan berhasil */
+.pesan-sukses {
+    background-color: #dff5e5;
+    color: #257340;
+    padding: 12px;
+    border-radius: 7px;
+    text-align: center;
+    margin-bottom: 17px;
+    font-size: 14px;
+}
+
+/* Tombol atau link kembali */
+.link-kembali {
+    display: block;
+    margin-top: 15px;
+    text-align: center;
+    color: #204fd3;
+    text-decoration: none;
+}
+.login-banner {
+    display: block;
+    width: 100%;
+    height: 135px;
+    object-fit: contain;
+    margin-bottom: 14px;
+}
+
+/* Dashboard */
+.navbar {
+    background: #1f2937;
+    padding: 12px 20px;
+}
+.navbar a {
+    color: #fff;
+    margin-right: 16px;
+    text-decoration: none;
+}
+.navbar a:hover {
+    text-decoration: underline;
+}
+.container {
+    max-width: 900px;
+    margin: 24px auto;
+    padding: 0 16px;
+}
+.cards {
+    display: flex;
+    gap: 16px;
+    margin-top: 16px;
+    flex-wrap: wrap;
+}
+.card-box {
+    flex: 1;
+    min-width: 180px;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 16px;
+}
+.card-box p {
+    font-size: 24px;
+    font-weight: bold;
+    margin: 8px 0 0;
+}
