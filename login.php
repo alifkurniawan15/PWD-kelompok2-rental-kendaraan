@@ -16,7 +16,7 @@ if (isset($_SESSION['id_user'])) {
     <title>Login - Rental Kendaraan</title>
 
     <!-- Menghubungkan file CSS -->
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="css/login.css">
 </head>
 <body>
     <div class="login-page">
